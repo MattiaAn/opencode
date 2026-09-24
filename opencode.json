@@ -1,0 +1,116 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  "plugin": ["opencode-queue"],
+
+  "provider": {
+    "idun-llm": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "NTNU LLM",
+
+      "options": {
+        "baseURL": "https://llm.hpc.ntnu.no/v1",
+        "apiKey": "{env:NTNU_API_KEY}",
+        "timeout": 600000
+      },
+
+      "models": {
+        "moonshotai/Kimi-K2.6": {
+          "name": "Kimi K2.6",
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          }
+        },
+
+        "NorAI/NorAI-Magistral-24B-reasoning": {
+          "name": "NorAI Magistral 24B Reasoning",
+          "modalities": {
+            "input": ["text"],
+            "output": ["text"]
+          }
+        },
+
+        "norallm/normistral-11b-thinking": {
+          "name": "NorMistral 11B Thinking",
+          "modalities": {
+            "input": ["text"],
+            "output": ["text"]
+          }
+        },
+
+        "NbAiLab/borealis-27b": {
+          "name": "Borealis 27B",
+          "modalities": {
+            "input": ["text"],
+            "output": ["text"]
+          }
+        },
+
+        "openai/gpt-oss-120b": {
+          "name": "GPT OSS 120B",
+          "modalities": {
+            "input": ["text"],
+            "output": ["text"]
+          }
+        },
+
+        "Qwen/Qwen3-Embedding-8B": {
+          "name": "Qwen3 Embedding 8B",
+          "modalities": {
+            "input": ["text"],
+            "output": ["text"]
+          }
+        },
+
+        "Qwen/Qwen3.8-27B-FP8": {
+          "name": "Qwen3.8-27B-FP8",
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          }
+        },
+
+        "nvidia/GLM-5.2-NVFP4": {
+          "name": "GLM 5.2 NVFP4",
+          "modalities": {
+            "input": ["text"],
+            "output": ["text"]
+          }
+        },
+
+        "mistralai/Mistral-Medium-3.5-128B": {
+          "name": "Mistral Medium 3.5 128B",
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          }
+        },
+
+        "MiniMaxAI/MiniMax-M3-MXFP8": {
+          "name": "MiniMax M3 MXFP8",
+          "modalities": {
+            "input": ["text", "image", "video"],
+            "output": ["text"]
+          }
+        },
+
+        "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp": {
+          "name": "DeepSeek V4 Flash Vision Exp",
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          }
+        },
+
+        "zai-org/GLM-5.3-Flash": {
+          "name": "GLM 5.3 Flash",
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          }
+        }
+      }
+    }
+  }
+}
